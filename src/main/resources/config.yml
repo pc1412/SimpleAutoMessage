@@ -2,8 +2,8 @@
 # SimpleAutoMessage 설정 파일
 # SimpleAutoMessage Configuration File
 #
-# Minecraft Paper 26.3+ 용으로 제작되었습니다.
-# Designed for Minecraft Paper 26.3+
+# Minecraft Paper 26.4.1 용으로 제작되었습니다.
+# Designed for Minecraft Paper 26.4.1
 #
 # 개발: pc1412 / OSCC
 # Developed by pc1412 / OSCC
@@ -100,5 +100,5 @@ message-lists:
     expiry: -1
     random: false
     messages:
-      - '&aSimpleAutoMessage &c0.1 &afor Paper 26.3+\n&aby pc1412 / OSCC'
+      - '&aSimpleAutoMessage &c0.1-26.4.1-alpha1 &afor Paper 26.4.1\n&aby pc1412 / OSCC'
       - '&a& 색상코드와 &#55FF55RGB 색상을 지원합니다.\n&aSupports & color codes and &#55FF55RGB colors.'

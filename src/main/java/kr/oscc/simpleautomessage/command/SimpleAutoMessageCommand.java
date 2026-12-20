@@ -82,7 +82,7 @@ public final class SimpleAutoMessageCommand implements CommandExecutor, TabCompl
     }
 
     private void sendVersion(CommandSender sender) {
-        sender.sendMessage(MessageParser.parseLegacy("&aSimpleAutoMessage &c" + plugin.getPluginMeta().getVersion() + " &afor Paper 26.3+"));
+        sender.sendMessage(MessageParser.parseLegacy("&aSimpleAutoMessage &c" + plugin.getPluginMeta().getVersion() + " &afor Paper 26.4.1"));
         sender.sendMessage(MessageParser.parseLegacy("&aby pc1412 - Running : &c" + Bukkit.getVersion()));
     }
 

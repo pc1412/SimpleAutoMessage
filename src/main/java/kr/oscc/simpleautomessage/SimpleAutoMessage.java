@@ -61,7 +61,7 @@ public final class SimpleAutoMessage extends JavaPlugin {
 
     public void printVersionBanner() {
         getComponentLogger().info(kr.oscc.simpleautomessage.message.MessageParser.parseLegacy(
-                "&aSimpleAutoMessage &c" + getPluginMeta().getVersion() + " &afor Paper 26.3+"));
+                "&aSimpleAutoMessage &c" + getPluginMeta().getVersion() + " &afor Paper 26.4.1"));
         getComponentLogger().info(kr.oscc.simpleautomessage.message.MessageParser.parseLegacy(
                 "&aby pc1412 - Running : &c" + Bukkit.getVersion()));
     }

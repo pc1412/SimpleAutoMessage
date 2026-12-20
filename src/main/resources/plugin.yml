@@ -1,10 +1,10 @@
 name: SimpleAutoMessage
-version: '0.1'
+version: '0.1-26.4.1-alpha1'
 main: kr.oscc.simpleautomessage.SimpleAutoMessage
-api-version: '26.3'
+api-version: '26.4.1'
 author: pc1412
 website: https://oscc.kr
-description: Simple automatic message plugin for Paper 26.3+
+description: Simple automatic message plugin for Paper 26.4.1
 
 commands:
   simpleautomessage:

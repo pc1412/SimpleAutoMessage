@@ -6,11 +6,11 @@
 
     <groupId>kr.oscc</groupId>
     <artifactId>SimpleAutoMessage</artifactId>
-    <version>0.1</version>
+    <version>0.1-26.4.1-alpha1</version>
     <packaging>jar</packaging>
 
     <name>SimpleAutoMessage</name>
-    <description>Simple automatic message plugin for Paper 26.3+</description>
+    <description>Simple automatic message plugin for Paper 26.4.1</description>
     <url>https://oscc.kr</url>
 
     <properties>
@@ -29,7 +29,7 @@
         <dependency>
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
-            <version>26.3.build.178-stable</version>
+            <version>26.4.1.build.78-alpha</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>

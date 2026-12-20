@@ -1,11 +1,13 @@
 # SimpleAutoMessage
 
-Minecraft Paper 26.3+용 간단한 자동 메시지 플러그인입니다.
+[Paper 26.4.1 Alpha 빌드 및 검증 결과](README-PAPER26.4.1.md)
 
-* 버전: 0.1
+Minecraft Paper 26.4.1 Alpha용 간단한 자동 메시지 플러그인입니다.
+
+* 버전: 0.1-26.4.1-alpha1
 * 제작자: pc1412 / OSCC
 * 웹사이트: https://oscc.kr
-* 대상 버전: Paper 26.3+
+* 대상 버전: Paper 26.4.1 Alpha
 * Java: 25+
 
 ## 주요 기능
@@ -47,7 +49,7 @@ mvn clean package
 
 ## 라이선스 / 참고 프로젝트
 
-SimpleAutoMessage는 pc1412 / OSCC가 Minecraft Paper 26.3+ 환경에 맞게 다시 작성한 플러그인입니다.
+SimpleAutoMessage는 pc1412 / OSCC가 Minecraft Paper 26.4.1 Alpha 환경에 맞게 다시 작성한 플러그인입니다.
 
 이 프로젝트는 marceloOo의 MIT 라이선스 기반 AutoMessage 프로젝트를 참고했습니다.
 
